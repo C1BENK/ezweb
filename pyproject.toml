@@ -37,9 +37,9 @@ dependencies = [
 dev = ["pytest>=7.0", "pytest-mock>=3.10"]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/ezweb"
-Repository = "https://github.com/yourusername/ezweb"
-Issues = "https://github.com/yourusername/ezweb/issues"
+Homepage = "https://github.com/C1BENK/ezweb"
+Repository = "https://github.com/C1BENK/ezweb"
+Issues = "https://github.com/C1BENK/ezweb/issues"
 
 [tool.setuptools.packages.find]
 include = ["ezweb*"]

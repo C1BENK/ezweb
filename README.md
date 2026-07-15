@@ -23,7 +23,7 @@ print(web.images())
 ## Instalasi
 
 ```bash
-pip install ezweb
+pip install ezwebb
 ```
 
 Requirement: Python 3.8+. Dependency (`requests`, `beautifulsoup4`, `lxml`) otomatis terpasang.
